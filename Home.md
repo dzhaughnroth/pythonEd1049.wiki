@@ -1,1 +1,3 @@
-Welcome to the pythonEd1049 wiki!
+Welcome to the pythonEd2024 wiki!
+
+
